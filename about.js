@@ -59,7 +59,7 @@ const roles = [
 find('timeline').innerHTML = roles.map(role =>
   `<article class="position"><small>${role.dates}</small><h3>${role.title}</h3><p>${role.details}</p><ul>${role.work.map(line => `<li>${line}</li>`).join('')}</ul></article>`
 ).join('');
-find('demo-context').textContent = t('Explore a planned project inspired by industrial software and equipment monitoring.','Conheça um projeto planejado inspirado em software industrial e monitoramento de equipamentos.','Descubre un proyecto previsto inspirado en el software industrial y la monitorización de equipos.');
+find('demo-context').textContent = t('Explore a project inspired by industrial software and equipment monitoring.','Conheça um projeto inspirado em software industrial e monitoramento de equipamentos.','Descubre un proyecto inspirado en el software industrial y la monitorización de equipos.');
 find('demo-link').textContent = t('Explore the project','Conhecer o projeto','Ver el proyecto');
 find('demo-link').href = projectURL('industrial-monitor',lang);
 find('visit').textContent = t('Visit my studio in 3D','Visitar meu estúdio em 3D','Visitar mi estudio en 3D');

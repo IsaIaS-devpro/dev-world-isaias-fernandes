@@ -43,7 +43,7 @@ The portfolio is available in **English, Portuguese and Spanish**, with language
 
 ### Project Destinations
 
-The city currently contains four planned software projects:
+The city currently presents four software projects:
 
 - **Industrial Monitor** — Real-time monitoring of simulated factory equipment
 - **Commerce & Orders** — Order and inventory consistency
@@ -164,7 +164,7 @@ The `.nojekyll` file disables Jekyll processing and is useful for preserving sta
 ### Adding a Project
 
 1. Add a stable project ID and destination to `destinations.js`.
-2. Add translated summaries and planned architecture details.
+2. Add translated summaries and architecture details.
 3. Add a detailed brief to `project-briefs.js`.
 4. Choose an existing building index or add an appropriate 3D destination.
 5. Set `x` and `z` coordinates near the building entrance.
